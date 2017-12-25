@@ -7,11 +7,11 @@
 ### [Описание класса Sort](https://github.com/papalos/Sort_Algorithm/wiki/class-Sort)
 ## Алгоритмы сортировки:
 ##### [Сортировка выбором](https://github.com/papalos/Sort_Algorithm/wiki/Select)
-##### Сортировка вставками
-##### Сортировка Шелла
-##### Сортировка быстрая
-##### Сортировка слиянием
-##### Сортировка поразрядная
+##### [Сортировка вставками](https://github.com/papalos/Sort_Algorithm/wiki/Insert)
+##### [Сортировка Шелла](https://github.com/papalos/Sort_Algorithm/wiki/Shell)
+##### [Сортировка быстрая](https://github.com/papalos/Sort_Algorithm/wiki/Quick)
+##### [Сортировка слиянием](https://github.com/papalos/Sort_Algorithm/wiki/Merge)
+##### [Сортировка поразрядная](https://github.com/papalos/Sort_Algorithm/wiki/Radix)
 
 
 
